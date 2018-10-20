@@ -1,6 +1,7 @@
 # VAT
 
 * [Home](https://github.com/Pegagus-IT/VAT/wiki/Home/)
+* [Opdracht](https://github.com/Pegagus-IT/VAT/wiki/Opdracht/)
 * [Implementatie](https://github.com/Pegagus-IT/VAT/wiki/Implementatie/)
 * [Diagrammen](https://github.com/Pegagus-IT/VAT/wiki/Diagrammen/)
   * [Usecasediagram](https://github.com/Pegagus-IT/VAT/wiki/Usecasediagram/)
