@@ -10,4 +10,5 @@
   * [Klassediagram](https://github.com/Pegagus-IT/VAT/wiki/Klassediagram/)
   * [Sequentiediagram](https://github.com/Pegagus-IT/VAT/wiki/Sequentiediagram/)
   * [Deploymentdiagram](https://github.com/Pegagus-IT/VAT/wiki/Deploymentdiagram/)
+* [Vormen](https://github.com/Pegagus-IT/VAT/wiki/Vormen/)
 * [Productverantwoording](https://github.com/Pegagus-IT/VAT/wiki/Productverantwoording/)
