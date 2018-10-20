@@ -5,6 +5,7 @@ Welkom op de VAT Wiki homepagina, om alle kennis op te doen over dit project kan
 ### Inhoudsopgave
 
 * [Home](https://github.com/Pegagus-IT/VAT/wiki/Home/)
+* [Opdracht](https://github.com/Pegagus-IT/VAT/wiki/Opdracht/)
 * [Implementatie](https://github.com/Pegagus-IT/VAT/wiki/Implementatie/)
 * [Diagrammen](https://github.com/Pegagus-IT/VAT/wiki/Diagrammen/)
   * [Usecasediagram](https://github.com/Pegagus-IT/VAT/wiki/Usecasediagram/)
