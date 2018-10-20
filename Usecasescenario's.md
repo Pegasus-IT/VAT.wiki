@@ -3,12 +3,12 @@
 > Voor referentie neem de [Usecasediagram](https://github.com/Pegagus-IT/VAT/wiki/Usecasediagram/) erbij.
 
 ### Inhoud
-* [Nieuwe vorm toevoegen]()
-* [Vorm aanpassen]()
-* [Vorm verwijderen]()
-* [Laden]()
-* [Opslaan]()
-* [Applicatie sluiten]()
+* [Nieuwe vorm toevoegen](https://github.com/Pegagus-IT/VAT/wiki/Usecasescenario's#nieuwe-vorm-toevoegen)
+* [Vorm aanpassen](https://github.com/Pegagus-IT/VAT/wiki/Usecasescenario's#vorm-aanpassen)
+* [Vorm verwijderen](https://github.com/Pegagus-IT/VAT/wiki/Usecasescenario's#vorm-verwijderen)
+* [Laden](https://github.com/Pegagus-IT/VAT/wiki/Usecasescenario's#laden)
+* [Opslaan](https://github.com/Pegagus-IT/VAT/wiki/Usecasescenario's#opslaan)
+* [Applicatie sluiten](https://github.com/Pegagus-IT/VAT/wiki/Usecasescenario's#applicatie-sluiten)
 
 
 ### Nieuwe vorm toevoegen
