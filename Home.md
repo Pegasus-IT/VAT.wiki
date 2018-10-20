@@ -4,15 +4,16 @@ Welkom op de VAT Wiki homepagina, om alle kennis op te doen over dit project kan
 
 ### Inhoudsopgave
 
-* Implementatie
-* Diagrammen
-  * Usecase diagram
-  * Usecase scenario's
-  * Klassediagram
-  * Sequentie diagram
-  * Deployment diagram
-* De applicatie starten
-* Productverantwoording
+* [Home](https://github.com/Pegagus-IT/VAT/wiki/Home/)
+* [Implementatie](https://github.com/Pegagus-IT/VAT/wiki/Implementatie/)
+* [Diagrammen](https://github.com/Pegagus-IT/VAT/wiki/Diagrammen/)
+  * [Usecasediagram](https://github.com/Pegagus-IT/VAT/wiki/Usecasediagram/)
+  * [Usecasescenario's](https://github.com/Pegagus-IT/VAT/wiki/Usecasescenarios/)
+  * [Klassediagram](https://github.com/Pegagus-IT/VAT/wiki/Klassediagram/)
+  * [Sequentiediagram](https://github.com/Pegagus-IT/VAT/wiki/Sequentiediagram/)
+  * [Deploymentdiagram](https://github.com/Pegagus-IT/VAT/wiki/Deploymentdiagram/)
+* [De applicatie starten](https://github.com/Pegagus-IT/VAT/wiki/De-applicatie-starten/)
+* [Productverantwoording](https://github.com/Pegagus-IT/VAT/wiki/Productverantwoording/)
 
 
 
