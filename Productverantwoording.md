@@ -42,5 +42,31 @@ De productie omgeving is het eindresultaat van de VAT applicatie.
 
 Voor het inrichten van MySQL kan word je doorverwezen naar [implementatie](https://github.com/Pegagus-IT/VAT/wiki/Implementatie#mysql-installeren).
 
+**Wat word er geleverd bij de applicatie**
+
+Door Avans is duidelijk aangeven wat ze minimaal verwachten voor een goede applicatie. 
+
+De verwachting waren als volgt:
+Minimaal 5 vormen met deze 3 vormen er al in: 
+* Bol
+* Blok
+* Cilinder
+
+Onze toevoeging hierop is:
+* Kegel
+* Kubus
+* Piramide
+
+Je kan alle vormen en berekeningen bekijken op de [vormen](https://github.com/Pegagus-IT/VAT/wiki/Vormen) pagina. Uiteindelijk kan je dus ook van deze vormen een analyse doen en de inhoud berekenen.
+
+We hebben het ook mogelijk gemaakt om aangemaakte vormen te gaan bewerken naar andere maten, je kan uiteindelijk ook de aangemaakt vormen verwijderen als dat nodig is.
+
+Het is ook mogelijk om vormen in te laden en op te slaan via:
+* Tekst
+* Object
+* SQL
+
+Als je nog meer dieper in wil gaan op hoe de applicatie werkt kan je de [Use Case Diagram](https://github.com/Pegagus-IT/VAT/wiki/Usecasediagram) en de [Use Case Scenario's](https://github.com/Pegagus-IT/VAT/blob/master/docs/Use%20Case%20Scenarios%20-%20VAT.pdf) erbij pakken. Als je nog meer informatie wil over een ander onderdeel kan je dit terug vinden in de sidebar.
+
 ### Testrapport
 Je kan het testrapport vinden in de docs folder ( of klik [hier](https://github.com/Pegagus-IT/VAT/blob/master/docs/Test%20Results%20-%20All_in_VAT_test.html) ), het testrapport is een html bestand dus je moet het project gecloont hebben om het goed in te zien of je moet de html code over kopiëren. 
