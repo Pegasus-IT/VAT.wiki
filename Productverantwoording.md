@@ -25,6 +25,8 @@ De ontwikkeling van deze applicatie heeft zich helemaal voorgedaan in [IntelliJ 
 
 De ontwikkel omgeving in IntelliJ is helemaal opgezet. Voor SQL op te zetten verwijzen we je door naar [implementatie](https://github.com/Pegagus-IT/VAT/wiki/Implementatie#sql-opzetten).
 
+Voor een handige video hoe je snel en makkelijk te werk kan gaan binnen IntelliJ klik dan [hier](https://github.com/Pegagus-IT/VAT/wiki/Video).
+
 ### Opzetten productie omgeving
 De productie omgeving is het eindresultaat van de VAT applicatie.
 
