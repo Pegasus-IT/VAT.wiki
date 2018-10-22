@@ -1,2 +1,12 @@
 ## Sequentiediagram
-![](https://github.com/Pegagus-IT/VAT/blob/master/docs/Sequence%20Diagram.png)
+![](https://github.com/Pegagus-IT/VAT/blob/master/docs/Sequence%20Diagram%20-%20Afsluiten.png)
+![](https://github.com/Pegagus-IT/VAT/blob/master/docs/Sequence%20Diagram%20-%20Inhoud%20Tonen.png)
+![](https://github.com/Pegagus-IT/VAT/blob/master/docs/Sequence%20Diagram%20-%20Laden%20Object.png)
+![](https://github.com/Pegagus-IT/VAT/blob/master/docs/Sequence%20Diagram%20-%20Laden%20SQL.png)
+![](https://github.com/Pegagus-IT/VAT/blob/master/docs/Sequence%20Diagram%20-%20Laden%20Tekst.png)
+![](https://github.com/Pegagus-IT/VAT/blob/master/docs/Sequence%20Diagram%20-%20Opslaan%20Object.png)
+![](https://github.com/Pegagus-IT/VAT/blob/master/docs/Sequence%20Diagram%20-%20Opslaan%20SQL.png)
+![](https://github.com/Pegagus-IT/VAT/blob/master/docs/Sequence%20Diagram%20-%20Opslaan%20Tekst.png)
+![](https://github.com/Pegagus-IT/VAT/blob/master/docs/Sequence%20Diagram%20-%20Vorm%20Aanpassen.png)
+![](https://github.com/Pegagus-IT/VAT/blob/master/docs/Sequence%20Diagram%20-%20Vorm%20Toevoegen.png)
+![](https://github.com/Pegagus-IT/VAT/blob/master/docs/Sequence%20Diagram%20-%20Vorm%20Verwijderen.png)
