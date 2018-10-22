@@ -16,6 +16,10 @@ Tijdens de development van deze applicatie hebben wij de keuze gemaakt om gebrui
 Als beheersysteem word deze github gebruikt, in deze github kan je alles vinden over de applicatie en ook alles goed bijhouden. Onder het kopje "[Code](https://github.com/Pegagus-IT/VAT)" in github kan je zoals het zelf al vermeld de code vinden van deze applicatie. 
 
 Via hier kan je de code ook weer clone naar je eigen werkomgeving meer informatie hierover kan je vinden bij [implementatie](https://github.com/Pegagus-IT/VAT/wiki/Implementatie).
+> Een kleine simple uitleg nodig over github bekijk dan [deze](https://guides.github.com/activities/hello-world/) pagina.
+
+### Opzetten ontwikkelomgeving
+De ontwikkeling van deze applicatie heeft zich helemaal voorgedaan in [IntelliJ IDEA](https://www.jetbrains.com/idea/), de keuze hiervoor is omdat IntelliJ veel handige tools heeft om het developer sneller en makkelijker te maken voor je. Dit kan dus uiteindelijk veel tijd schelen.
 
 ### Testrapport
 Je kan het testrapport vinden in de docs folder ( of klik [hier](https://github.com/Pegagus-IT/VAT/blob/master/docs/Test%20Results%20-%20All_in_VAT_test.html) ), het testrapport is een html bestand dus je moet het project gecloont hebben om het goed in te zien of je moet de html code over kopiëren. 
