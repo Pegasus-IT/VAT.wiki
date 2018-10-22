@@ -3,6 +3,8 @@
 ### Inhoud
 * [Development Tools](https://github.com/Pegagus-IT/VAT/wiki/Productverantwoording/#development-tools)
 * [Beheersysteem](https://github.com/Pegagus-IT/VAT/wiki/Productverantwoording/#beheersysteem)
+* [Opzetten ontwikkel omgeving](https://github.com/Pegagus-IT/VAT/wiki/Productverantwoording/#opzetten-ontwikkel-omgeving)
+* [Opzetten productie omgeving](https://github.com/Pegagus-IT/VAT/wiki/Productverantwoording/#opzetten-productie-omgeving)
 * [Testrapport](https://github.com/Pegagus-IT/VAT/wiki/Productverantwoording/#testrapport)
 
 ### Development Tools
