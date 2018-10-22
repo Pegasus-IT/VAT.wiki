@@ -9,6 +9,9 @@ Je kan het project clone op deze manier:
 
 > Heb je nog geen git? [Hier](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) kan je zien hoe je git installeert.
 
+### MySQL Installeren
+Voor deze applicatie hebben we [MySQL database versie 5.7.23](https://dev.mysql.com/downloads/mysql/5.7.html) gebruikt je kan het downloaden via [deze]([MySQL database versie 5.7.23](https://dev.mysql.com/downloads/mysql/5.7.html)) link.
+
 ### SQL opzetten
 Ben ervan verzekerd dat je al een applicatie op je computer hebt staan waarmee je MYSQL kan runnen, bijvoorbeeld [MAMP](https://www.mamp.info/en/) of [XAMPP](https://www.apachefriends.org/index.html).
 
