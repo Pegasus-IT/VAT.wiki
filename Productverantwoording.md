@@ -21,5 +21,7 @@ Via hier kan je de code ook weer clone naar je eigen werkomgeving meer informati
 ### Opzetten ontwikkelomgeving
 De ontwikkeling van deze applicatie heeft zich helemaal voorgedaan in [IntelliJ IDEA](https://www.jetbrains.com/idea/), de keuze hiervoor is omdat IntelliJ veel handige tools heeft om het developer sneller en makkelijker te maken voor je. Dit kan dus uiteindelijk veel tijd schelen.
 
+De ontwikkel omgeving in IntelliJ is helemaal opgezet.
+
 ### Testrapport
 Je kan het testrapport vinden in de docs folder ( of klik [hier](https://github.com/Pegagus-IT/VAT/blob/master/docs/Test%20Results%20-%20All_in_VAT_test.html) ), het testrapport is een html bestand dus je moet het project gecloont hebben om het goed in te zien of je moet de html code over kopiëren. 
