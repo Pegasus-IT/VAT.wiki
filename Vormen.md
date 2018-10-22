@@ -9,7 +9,6 @@ Hier staan alle vormen beschreven die de gebruiker kan gebruiken in deze applica
 * [Kegel](https://github.com/Pegagus-IT/VAT/wiki/Vormen#kegel)
 * [Kubus](https://github.com/Pegagus-IT/VAT/wiki/Vormen#kubus)
 * [Piramide](https://github.com/Pegagus-IT/VAT/wiki/Vormen#piramide)
-* [Prisma](https://github.com/Pegagus-IT/VAT/wiki/Vormen#prisma)
 
 ### Blok 
 ![](https://www.dr-aart.nl/Meetkunde_bestanden/Ruimtefiguren02.png)
@@ -61,11 +60,3 @@ Een piramide bestaat uit een veelhoek als grondvlak, met driehoekige zijvlakken 
 Oppervlakte = Oppervlakte opstaande vlakken + oppervlakte grondvlak
 
 Inhoud = 1/3 × oppervlakte grondvlak × hoogte
-### Prisma
-![](https://www.dr-aart.nl/Meetkunde_bestanden/Ruimtefiguren08.png)
-
-Een prisma bestaat uit een veelhoek als grondvlak en bovenvlak. Alle doorsneden van het prisma, evenwijdig aan het grondvlak van de prisma, zijn identiek.
-
-Oppervlakte = losse vlakken berekenen en optellen
-
-Inhoud = oppervlakte grondvlak × hoogte
