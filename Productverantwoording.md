@@ -38,7 +38,7 @@ De productie omgeving is het eindresultaat van de VAT applicatie.
 * [Minimaal java 8](https://www.java.com/nl/download/)
 * [MySQL database versie 5.7.23](https://dev.mysql.com/downloads/mysql/5.7.html)
 
-Voor het inrichten van MySQL kan word je doorverwezen naar [implementatie](https://github.com/Pegagus-IT/VAT/wiki/Implementatie#sql-opzetten).
+Voor het inrichten van MySQL kan word je doorverwezen naar [implementatie](https://github.com/Pegagus-IT/VAT/wiki/Implementatie#mysql-installeren).
 
 ### Testrapport
 Je kan het testrapport vinden in de docs folder ( of klik [hier](https://github.com/Pegagus-IT/VAT/blob/master/docs/Test%20Results%20-%20All_in_VAT_test.html) ), het testrapport is een html bestand dus je moet het project gecloont hebben om het goed in te zien of je moet de html code over kopiëren. 
