@@ -6,4 +6,4 @@ Tijdens de development is er gebruik gemaakt van [IntelliJ IDEA](https://www.jet
 Met deze tool is het vrij gemakkelijk om de applicatie te runnen dit kan doormiddel van het start icoon of via het command alt+shift+4.
 
 ### Production
-Start de applicatie op via de jar file.
+Start de applicatie op via de jar file. ([download link](https://github.com/Pegasus-IT/VAT/blob/master/docs/VAT-1.0-SNAPSHOT.jar?raw=true))
