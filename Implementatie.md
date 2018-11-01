@@ -20,6 +20,7 @@ Zorg er ook voor dat je een data base management application hebt een voorbeeld 
 
 1. Start Sequel Pro op.
 2. Connect naar de database met de door jou ingestelde gegevens. Niks ingesteld? standaard is de login: root en het wachtwoord: root.
-3. Maak een nieuw database aan doormiddel van rechtboven op het dropdown menu te drukken en dan "Add Database" of via het commando alt+shift+a, maak de naam van de database vat.
+3. Maak een nieuw database aan doormiddel van rechtboven op het dropdown menu te drukken en dan "Add Database" of via het commando alt+shift+a, maak de naam van de database "**vat**".
 4. Importeer de shapes tabel via het menu: file -> import ( Of via het commando command+shift+i ) en selecteer dan [dit](https://github.com/Pegagus-IT/VAT/blob/master/docs/vat.sql) sql bestand. Dit bestand staat in de docs folder in het gecloonde project. 
+5. Maak een nieuwe gebruiker aan in de database "**vat**" met gebruikersnaam "vat" en wachtwoord "$u_7h~M3dTc#*q2x4_L;oqJkc7wyx^/n"
 > Zorg er altijd voor dat je de MYSQL server aan hebt staan voor opslaan of inladen!
