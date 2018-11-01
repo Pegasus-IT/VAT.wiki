@@ -31,7 +31,7 @@ Voor een handige video hoe je snel en makkelijk te werk kan gaan binnen IntelliJ
 De productie omgeving is het eindresultaat van de VAT applicatie.
 
 **De oplevering van dit product bevat:**
-* [Het applicatie bestand]() ( VAT-snapshot.jar )
+* [Het applicatie bestand](https://github.com/Pegasus-IT/VAT/blob/master/docs/VAT-1.0-SNAPSHOT.jar?raw=true) ( VAT-1.0-SNAPSHOT.jar )
 * [De SQL](https://github.com/Pegagus-IT/VAT/blob/master/docs/vat.sql) ( De MySQL import )
 
 **De oplevering van dit product bevat niet:**
@@ -71,4 +71,4 @@ Het is ook mogelijk om vormen in te laden en op te slaan via:
 Als je nog meer dieper in wil gaan op hoe de applicatie werkt kan je de [Use Case Diagram](https://github.com/Pegagus-IT/VAT/wiki/Usecasediagram) en de [Use Case Scenario's](https://github.com/Pegagus-IT/VAT/blob/master/docs/Use%20Case%20Scenarios%20-%20VAT.pdf) erbij pakken. Als je nog meer informatie wil over een ander onderdeel kan je dit terug vinden in de sidebar.
 
 ### Testrapport
-Je kan het testrapport vinden in de docs folder ( of klik [hier](https://github.com/Pegagus-IT/VAT/blob/master/docs/Test%20Results%20-%20All_in_VAT_test.html) ), het testrapport is een html bestand dus je moet het project gecloont hebben om het goed in te zien of je moet de html code over kopiëren. 
+Je kan het testrapport vinden in de docs folder ( of klik [hier](https://rawcdn.githack.com/Pegasus-IT/VAT/37b50ea38f57783183810f8a1baf9ec97e088c56/docs/Test%20Results%20-%20All_in_VAT_test.html), het testrapport is een html bestand dus je moet het project gecloont hebben om het goed in te zien of je moet de html code over kopiëren. 
